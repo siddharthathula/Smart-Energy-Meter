@@ -1,0 +1,13 @@
+# Arduino build artifacts
+*.elf
+*.bin
+*.hex
+*.map
+build/
+
+# Secrets file
+secrets.h
+
+# OS artifacts
+.DS_Store
+Thumbs.db
